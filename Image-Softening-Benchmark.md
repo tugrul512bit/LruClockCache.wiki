@@ -54,7 +54,7 @@ int main()
 		size_t writemiss=0;
 		size_t read=0;
 		size_t write=0;
-		LruClockCache<int,int> cache(1024*5,
+		LruClockCache<int,int> cache(1024*1024,
 					[&](int key){ readmiss++; return map[key];},
 					[&](int key,int value){ writemiss++; map[key]=value; });
 
