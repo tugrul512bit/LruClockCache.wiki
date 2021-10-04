@@ -33,13 +33,15 @@ double mapToImaginary(int y, int imageHeight, double minI, double maxI)
 
 int main()
 {
-		using namespace std;
+        // mandelbrot generation + (softening X10) using a cache
 
-		std::map<int,int> map;
+	using namespace std;
+
+	std::map<int,int> map;
 
 	
-	    int imageWidth, imageHeight, maxN;
-	    double minR, maxR, minI, maxI;
+	int imageWidth, imageHeight, maxN;
+	double minR, maxR, minI, maxI;
 
 	 
         imageWidth=1024;
