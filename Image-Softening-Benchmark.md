@@ -6,6 +6,7 @@
 #include <math.h>
 #include "LruClockCache.h"
 
+// Mandelbrot set from stackoverflow
 int findMandelbrot(double cr, double ci, int max_iterations) {
   int i = 0;
   double zr = 0.0, zi = 0.0;
@@ -79,6 +80,7 @@ int main() {
     }
   }
 
+  // image softening (may not be accurate)
   for (int k = 0; k < 10; k++) {
     for (int i = 1; i < imageHeight - 1; i++) {
       for (int j = 1; j < imageWidth - 1; j++) {
