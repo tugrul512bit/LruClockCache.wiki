@@ -133,12 +133,12 @@ int main() {
 
 ```
 
-FX8150: 3.2 seconds (~19.5 million pixels per second)
+FX8150: 2.2 seconds (~28 million pixels per second)
 
-https://www.codechef.com/ide: 2.3 seconds (~27.5 million pixels per second)
+https://www.codechef.com/ide: 2.3 seconds (~27.5 million pixels per second) (old version)
 
-http://cpp.sh: 2.2 seconds (28 million pixels per second)
+http://cpp.sh: 2.2 seconds (28 million pixels per second)(old version)
 
-https://www.tutorialspoint.com/compile_cpp_online.php: 8.8 seconds
+https://www.tutorialspoint.com/compile_cpp_online.php: 8.8 seconds(old version)
 
-https://www.programiz.com/cpp-programming/online-compiler: 17 seconds
+https://www.programiz.com/cpp-programming/online-compiler: 17 seconds(old version)
