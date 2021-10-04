@@ -140,3 +140,7 @@ int main()
 }
 
 ```
+
+FX8150: 3.2 seconds (~19.5 million pixels per second)
+
+https://www.codechef.com/ide: 2.3 seconds (~27.5 million pixels per second)
