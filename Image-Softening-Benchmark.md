@@ -1,14 +1,9 @@
 ```CPP
 #include <iostream>
-
 #include <mutex>
-
 #include <map>
-
 #include <time.h>
-
 #include <math.h>
-
 #include "LruClockCache.h"
 
 int findMandelbrot(double cr, double ci, int max_iterations) {
