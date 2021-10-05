@@ -11,3 +11,5 @@ Here, cache miss functions work with vector of values and a cache-line key as a 
      If this is read-miss, return vector of values
      If this is write-miss, update from vector values
 ```
+
+Extra book-keeping for the cache line makes random-access performance bad. Improves only high-data-reuse scenarios with many sequential accesses and only through setSubArray & getSubArray functions. For chaotic access patterns, normal cache (LruClockCache) should be used and its bandwidth would depend on the sizeof value type. For 32bit integer values and low end system, its around 110MB/s. So, several kB per object would catch max RAM bandwidth in random access pattern.
