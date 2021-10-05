@@ -2,11 +2,11 @@ CachedArray is an integer-only (size_t) indexed array of any type. It is cached 
 
 Here, cache miss functions work with vector of values and a key as a start point. CachedArray expects user to do the data updates in these functions with stride of cache line width to not overlap with any unique key. Example:
 
-'''
+```
      For i from 0 to cacheLineWidth
          index = key*cacheLineWidth + i;
          use index
 
      If this is read-miss, return vector of values
      If this is write-miss, update from vector values
-'''
+```
