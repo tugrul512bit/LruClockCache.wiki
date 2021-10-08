@@ -73,43 +73,6 @@
 		return 0;
 	}
 
-	// direct-mapped cache
-	if(false)
-	{
-		size_t readmiss = 0;
-		size_t writemiss = 0;
-		size_t read = 0;
-		size_t write = 0;
-		std::map<int,int> backingStore;
-		DirectMappedCache<int,int> cache(1024*1024,
-		    [ & ](int key) {
-		      readmiss++;
-		      return backingStore[key];
-		    },
-		    [ & ](int key, int value) {
-		      writemiss++;
-		      backingStore[key] = value;
-		    });
-		int nBench = 1000000;
-		for(int j=0;j<100;j++)
-		{
-			size_t tot=0;
-
-			{
-				CpuBenchmarker bench(nBench*2*4,":",nBench*2);
-				for(int i=0;i<nBench;i++)
-				{
-					read++;
-					write++;
-					cache.set(i,i*2);
-					tot += cache.get(i);
-				}
-				//cache.flush();
-			}
-			std::cout<<tot<<std::endl;
-			std::cout<<"read hit: "<<100*(read-readmiss)/(float)read<<"%"<<std::endl;
-			std::cout<<"write hit: "<<100*(write-writemiss)/(float)write<<"%"<<std::endl;
-		}
     }
 ```
 
