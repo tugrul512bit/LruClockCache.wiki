@@ -164,8 +164,8 @@ int main() {
       // "nRepeats" iterations better for benchmarking
       // tiled-computing to make even better cache-hit ratio
       for (size_t k = 0; k < nRepeats; k++) {
-        for (int tiley = 0; tiley < 32; tiley++) {
-          for (int tilex = 0; tilex < 32; tilex++) {
+        for (int tiley = 0; tiley < imageHeight/32; tiley++) {
+          for (int tilex = 0; tilex < imageWidth/32; tilex++) {
             for (int jj = 0; jj < 32; jj++) {
               for (int ii = 0; ii < 32; ii++) {
                 const int i = tilex * 32 + ii;
