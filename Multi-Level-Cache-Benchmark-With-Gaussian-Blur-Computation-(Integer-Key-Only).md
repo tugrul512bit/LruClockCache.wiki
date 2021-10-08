@@ -35,7 +35,7 @@ Finished!
 
 ```
 
-[Codechef.com](https://www.codechef.com/ide) with codeScaling=16 at start: up to 750 million lookups per second
+[Codechef.com](https://www.codechef.com/ide) with cacheScaling=16 at start: up to 750 million lookups per second
 ```
 LLC cache hit ratio (read)=1
 LLC cache hit ratio (write)=1
