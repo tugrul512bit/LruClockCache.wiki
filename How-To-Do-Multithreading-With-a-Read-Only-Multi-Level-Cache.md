@@ -1,4 +1,4 @@
-* LLC(Last Level Cache) should be created only once and wrapped by a std::shared_ptr. It is the synchronization point for all reads (for now, write-sync will be added later).
+* LLC(Last Level Cache) should be created only once and wrapped by an std::shared_ptr. It is the synchronization point for all reads (for now, write-sync will be added later).
 * Every thread needs to create its own CacheThreader object using the common LLC object's shared_ptr smart pointer.
 * Now every thread can read the backing-store (file read, web download, whatever it is) freely
 
