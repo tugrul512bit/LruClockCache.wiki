@@ -217,8 +217,8 @@ int main() {
     }
     cout << "Finished!" << endl;
 
-    cache.flush();
-    output.flush(); // every thread needs to call flush on its own CacheThreader object after work is complete
+    cache.flush(); // every thread needs to call flush on its own CacheThreader object after work is complete
+    output.flush(); 
     LLC.flush();   // only call from main thread that owns the LLC
   }
   return 0;
