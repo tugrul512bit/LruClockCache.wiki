@@ -71,8 +71,6 @@
 		}
 		std::cout<<"sum of random numbers:"<<total<<std::endl;
 		return 0;
-	}
-
     }
 ```
 
