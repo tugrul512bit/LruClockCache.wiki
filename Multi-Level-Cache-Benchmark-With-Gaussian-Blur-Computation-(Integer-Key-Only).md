@@ -1,3 +1,59 @@
+FX8150 3.6GHz: Up to 400 million lookups per second
+```
+LLC cache hit ratio (read)=0.889111
+LLC cache hit ratio (write)=0.0463966
+L1 tags = 16384 L2 tags=65536 LLC tags=262144 performance: 3126881009 nanoseconds     (bandwidth = 66.81 MB/s)      (throughput = 59.87 nanoseconds per iteration) 
+Finished!
+LLC cache hit ratio (read)=0.89
+LLC cache hit ratio (write)=0.11
+L1 tags = 32768 L2 tags=131072 LLC tags=524288 performance: 3109395649 nanoseconds     (bandwidth = 67.18 MB/s)      (throughput = 59.54 nanoseconds per iteration) 
+Finished!
+LLC cache hit ratio (read)=1.00
+LLC cache hit ratio (write)=1.00
+L1 tags = 65536 L2 tags=262144 LLC tags=1048576 performance: 2882339512 nanoseconds     (bandwidth = 72.47 MB/s)      (throughput = 55.19 nanoseconds per iteration) 
+Finished!
+LLC cache hit ratio (read)=1.00
+LLC cache hit ratio (write)=1.00
+L1 tags = 131072 L2 tags=524288 LLC tags=2097152 performance: 2852149115 nanoseconds     (bandwidth = 73.24 MB/s)      (throughput = 54.61 nanoseconds per iteration) 
+Finished!
+LLC cache hit ratio (read)=1.00
+LLC cache hit ratio (write)=1.00
+L1 tags = 262144 L2 tags=1048576 LLC tags=4194304 performance: 872660999 nanoseconds     (bandwidth = 239.38 MB/s)      (throughput = 16.71 nanoseconds per iteration) 
+Finished!
+LLC cache hit ratio (read)=1.00
+LLC cache hit ratio (write)=1.00
+L1 tags = 524288 L2 tags=2097152 LLC tags=8388608 performance: 739535392 nanoseconds     (bandwidth = 282.47 MB/s)      (throughput = 14.16 nanoseconds per iteration) 
+Finished!
+LLC cache hit ratio (read)=1.00
+LLC cache hit ratio (write)=1.00
+L1 tags = 1048576 L2 tags=4194304 LLC tags=16777216 performance: 133906416 nanoseconds     (bandwidth = 1560.02 MB/s)      (throughput = 2.56 nanoseconds per iteration) 
+Finished!
+LLC cache hit ratio (read)=1.00
+LLC cache hit ratio (write)=1.00
+L1 tags = 2097152 L2 tags=8388608 LLC tags=33554432 performance: 131743431 nanoseconds     (bandwidth = 1585.63 MB/s)      (throughput = 2.52 nanoseconds per iteration) 
+Finished!
+
+```
+
+[Codechef.com](https://www.codechef.com/ide) with codeScaling=16 at start: up to 750 million lookups per second
+```
+LLC cache hit ratio (read)=1
+LLC cache hit ratio (write)=1
+L1 tags = 262144 L2 tags=1048576 LLC tags=4194304 performance: 590046720 nanoseconds     (bandwidth = 354.03 MB/s)      (throughput = 11.30 nanoseconds per iteration) 
+Finished!
+LLC cache hit ratio (read)=1.00
+LLC cache hit ratio (write)=1.00
+L1 tags = 524288 L2 tags=2097152 LLC tags=8388608 performance: 561319930 nanoseconds     (bandwidth = 372.15 MB/s)      (throughput = 10.75 nanoseconds per iteration) 
+Finished!
+LLC cache hit ratio (read)=1.00
+LLC cache hit ratio (write)=1.00
+L1 tags = 1048576 L2 tags=4194304 LLC tags=16777216 performance: 69739823 nanoseconds     (bandwidth = 2995.37 MB/s)      (throughput = 1.34 nanoseconds per iteration) 
+Finished!
+
+```
+
+Source code:
+
 ```CPP
 
 #include <iostream>
