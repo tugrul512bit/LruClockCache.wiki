@@ -1,3 +1,5 @@
+This is for single-thread read+write usage scenario. For multithreaded use, either use only getThreadSafe/setThreadSafe method on a lone cache instance (not multi-level) or use the multi level cache for read-only use.
+
 FX8150 3.6GHz: Up to 400 million lookups per second
 ```
 LLC cache hit ratio (read)=0.889111
