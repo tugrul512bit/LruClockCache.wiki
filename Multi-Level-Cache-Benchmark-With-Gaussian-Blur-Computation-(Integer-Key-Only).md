@@ -1,4 +1,4 @@
-This is for single-thread read+write usage scenario. For multithreaded use, either use only getThreadSafe/setThreadSafe method on a lone cache instance (not multi-level) or use the multi level cache for read-only use.
+This is for single-thread read+write usage scenario. For multithreaded access, either use only getThreadSafe/setThreadSafe method on a lone cache instance (not multi-level) or use the multi level cache and do read-only access. Read-only access is inherently coherent. But writing method requires extra features (to be added later) for multithreading. 
 
 FX8150 3.6GHz: Up to 400 million lookups per second
 ```
