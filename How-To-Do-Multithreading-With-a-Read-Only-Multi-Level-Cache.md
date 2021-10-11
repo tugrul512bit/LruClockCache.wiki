@@ -1,6 +1,7 @@
 * LLC(Last Level Cache) should be created only once and wrapped by an std::shared_ptr. It is the synchronization point for all reads (for now. Write-sync will be added later. But single-threaded read+write works.).
 * Every thread needs to create its own CacheThreader object using the common LLC object's shared_ptr smart pointer.
 * Now every thread can read the backing-store (file read, web download, whatever it is) freely
+* Currently DirectMappedMultiThreadCache.h and LruClockCache.h support LLC usage. LruClockCache has better hit-ratio but DirectMappedMultiThreadCache has much less lock contention between threadsa. Benchmarks indicate up to **2.5 billion lookups per second** performance when setup is made with DirectMappedMultiThreadCache as LLC and CacheThreader as the per-thread private cache.
 
 ## Benchmark
 
