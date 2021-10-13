@@ -1,0 +1,1 @@
+The algorithm contains a circular buffer to hold tags. There are two hands of clock. One hand gives a second chance to a tag to be saved from eviction later if it was accessed before. The other hand evicts if it finds a non-accessed tag.
