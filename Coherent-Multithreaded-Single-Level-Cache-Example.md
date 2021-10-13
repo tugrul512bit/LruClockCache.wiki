@@ -1,4 +1,7 @@
 ```CPP
+#include<fstream>
+#include<iostream>
+#include<vector>
 #include"NWaySetAssociativeMultiThreadCache.h"
 // or #include"DirectMappedMultiThreadCache.h"
 int main()
@@ -132,3 +135,23 @@ int main()
 	return 0;
 }
 ```
+Results on FX8150 (3.6 GHz):
+
+```
+cacheSize = 524288  image size=32x32   performance: 3199512 nanoseconds     (bandwidth = 56.26 MB/s)      (throughput = 71.10 nanoseconds per iteration) 
+Finished!
+cacheSize = 524288  image size=64x64   performance: 7966699 nanoseconds     (bandwidth = 96.50 MB/s)      (throughput = 41.45 nanoseconds per iteration) 
+Finished!
+cacheSize = 524288  image size=128x128   performance: 24354866 nanoseconds     (bandwidth = 130.37 MB/s)      (throughput = 30.68 nanoseconds per iteration) 
+Finished!
+cacheSize = 524288  image size=256x256   performance: 69921027 nanoseconds     (bandwidth = 184.54 MB/s)      (throughput = 21.68 nanoseconds per iteration) 
+Finished!
+cacheSize = 524288  image size=512x512   performance: 183688499 nanoseconds     (bandwidth = 283.20 MB/s)      (throughput = 14.12 nanoseconds per iteration) 
+Finished!
+cacheSize = 524288  image size=1024x1024   performance: 889042572 nanoseconds     (bandwidth = 234.97 MB/s)      (throughput = 17.02 nanoseconds per iteration) 
+Finished!
+cacheSize = 524288  image size=2048x2048   performance: 5144069803 nanoseconds     (bandwidth = 162.76 MB/s)      (throughput = 24.58 nanoseconds per iteration) 
+Finished!
+```
+
+14 nanoseconds per pixel access = **~70 million lookups per second**, coherently with writes and reads (but order of reads/writes are not taken into consideration here, only cache coherency tested, not image quality)
