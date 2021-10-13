@@ -8,4 +8,4 @@ Multi-threaded coherent single-level **read+write** cache ([N-way set associativ
 
 Multi-threaded coherent single-level **read+write** cache ([Direct Mapped](https://github.com/tugrul512bit/LruClockCache/blob/main/integer_key_specialization/DirectMappedMultiThreadCache.h)) = ~150 M lookups per second in a partially conflicting Gaussian Blur operation
 
-Multi-threaded multi-level **read-only** cache ([Single Thread Direct Mapped + Single Thread Lru Approximation + Multithread Direct Mapped](https://github.com/tugrul512bit/LruClockCache/blob/main/sample_coherency/read_only_multithreaded.cpp)) = 2400 M lookups per second in a sequential but non-thrashing access pattern
+Multi-threaded multi-level **read-only** cache ([Per-Thread Private Direct Mapped + Per-Thread Private Lru Approximation + Multithreaded Shared Direct Mapped LLC](https://github.com/tugrul512bit/LruClockCache/blob/main/sample_coherency/read_only_multithreaded.cpp)) = 2400 M lookups per second in a sequential but non-thrashing access pattern
