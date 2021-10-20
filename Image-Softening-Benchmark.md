@@ -62,7 +62,7 @@ int main() {
       map[key] = value;
     });
 
-  ofstream g("output_image.ppm");
+  ofstream g("output_image.ppm",ios::binary);
   g << "P6" << endl;
   g << imageWidth << " " << imageHeight << endl;
   g << "255" << endl;
