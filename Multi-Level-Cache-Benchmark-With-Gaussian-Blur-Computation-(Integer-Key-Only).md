@@ -130,7 +130,7 @@ int main() {
 
     CacheThreader < LruClockCache, int, int > cache(LLC, L1size, L2size);
 
-    ofstream output("output_image_scaling" + std::to_string(cacheScaling) + ".ppm");
+    ofstream output("output_image_scaling" + std::to_string(cacheScaling) + ".ppm",ios::binary);
     output << "P6" << endl;
     output << imageWidth << " " << imageHeight << endl;
     output << "255" << endl;
